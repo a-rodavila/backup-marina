@@ -1,0 +1,306 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8dce5, #eacbd8, #f5e4eb);
+    font-family: Georgia, serif;
+    color: #87566b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.welcome, .menu {
+    background: rgba(255, 249, 251, 0.96);
+    padding: 45px 30px;
+    border-radius: 30px;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 15px 45px #a76b8240;
+    animation: aparecer 1.2s ease;
+    border: 1px solid white;
+}
+
+.decoracion {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.subtitulo {
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: #b17a91;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #a45e7c;
+}
+
+.mensaje {
+    line-height: 2;
+    margin-bottom: 30px;
+    color: #866477;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    transition: 0.35s;
+}
+
+#entrar {
+    background: #c982a0;
+    color: white;
+    padding: 15px 27px;
+    border-radius: 30px;
+    font-size: 16px;
+    box-shadow: 0 5px 15px #c982a055;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.05);
+}
+
+.menu > p {
+    margin-bottom: 25px;
+}
+
+.opciones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background: #f5e0e9;
+    color: #98617a;
+    border-radius: 22px;
+    padding: 25px 10px;
+    font-size: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #f0d2df;
+}
+
+.tarjeta span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.tarjeta small {
+    font-size: 12px;
+}
+
+.pie {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #b17a91;
+}
+
+#contenido {
+    margin-top: 30px;
+    padding: 25px;
+    background: #fff1f6;
+    border-radius: 22px;
+    line-height: 1.8;
+    animation: aparecer 0.7s ease;
+}
+
+#contenido h2 {
+    color: #a45e7c;
+    margin-bottom: 15px;
+}
+
+#contenido h3 {
+    color: #a45e7c;
+    line-height: 1.6;
+}
+
+#volver {
+    background: #c982a0;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+.respuestas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.respuestas button {
+    background: #c982a0;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    min-width: 250px;
+    min-height: 70px;
+    box-shadow: 0 5px 15px #c982a055;
+}
+
+#respuestaPensar {
+    background: #b99aaa;
+}
+
+#mensajeRespuesta {
+    margin-top: 20px;
+    color: #a45e7c;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+.corazones-final {
+    font-size: 30px;
+    letter-spacing: 8px;
+    margin: 20px 0;
+    animation: latido 2s infinite ease-in-out;
+}
+
+.final-especial {
+    animation: aparecer 1.5s ease;
+}
+
+.final-especial h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.final-especial p {
+    line-height: 2;
+    margin: 20px 0;
+    color: #87566b;
+}
+
+.final-especial h3 {
+    margin-top: 30px;
+    color: #a45e7c;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.final-especial .corazones-final {
+    margin: 25px 0;
+}
+
+/* CARTA SECRETA */
+.carta-secreta {
+    background: linear-gradient(145deg, #fff8e9, #f8ead5);
+    border: 2px solid #e8cfaa;
+    border-radius: 8px;
+    padding: 35px 25px;
+    position: relative;
+    box-shadow: 0 10px 30px #8f6b4930;
+    animation: cartaAparecer 1.5s ease;
+    color: #765943;
+}
+
+.carta-secreta::before {
+    content: "♡";
+    display: block;
+    font-size: 25px;
+    color: #bd8d79;
+    margin-bottom: 20px;
+}
+
+.carta-secreta h2 {
+    color: #9c6657 !important;
+    font-size: 25px;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.carta-secreta p {
+    line-height: 2.2;
+    margin: 22px 0;
+    color: #765943;
+    font-size: 15px;
+}
+
+.carta-secreta h3 {
+    color: #a45e7c;
+    margin-top: 30px;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+.carta-secreta .corazones-final {
+    color: #b9798d;
+}
+
+/* ANIMACIONES */
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.12);
+        opacity: 1;
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cartaAparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(35px) rotate(-2deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) rotate(0);
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 400px) {
+    .opciones {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .respuestas button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .carta-secreta {
+        padding: 25px 15px;
+    }
+}
